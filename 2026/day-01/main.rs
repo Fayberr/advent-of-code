@@ -36,7 +36,7 @@ fn main() {
         top_three_nums.push(*num.0)
     }
 
-    let [x, y, z] = top_three_nums[..3] else { panic!("Expected three IDs");};
+    let [x, y, z] = top_three_nums[..3] else { panic!("Couldnt Destrcture numbers from Vector.");};
 
 
     println!("{} x {} x {} = {}", x, y, z, x * z * y)
